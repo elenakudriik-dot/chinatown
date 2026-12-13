@@ -77,7 +77,6 @@ def send_outgoing_messages(vk):
                 flush=True
             )
 
-
 #              ЗАПУСК БОТА
 
 def main():
@@ -166,19 +165,6 @@ def main():
                     )
                 except:
                     pass
-
-                try:
-                    vk.messages.send(
-                        peer_id=peer_id,
-                        message="Произошла ошибка. Попробуй ещё раз.",
-                        random_id=0
-                    )
-                except Exception as send_error:
-                    print(
-                        "Ошибка отправки сообщения:",
-                        repr(send_error),
-                        flush=True
-                    )
 
                 try:
                     send_outgoing_messages(vk)
