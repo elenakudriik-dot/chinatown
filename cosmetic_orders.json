@@ -1,0 +1,48 @@
+{
+    "8665CCB7": {
+        "id": "8665CCB7",
+        "status": "approved",
+        "vk_user_id": 1125550202,
+        "player_id": "1ec6b10d3ab64a5fb68953b782be0eb7",
+        "player_name": "Олли Бurnман",
+        "price": 1000,
+        "created_at": "2026-12-09T18:19:18.583789+00:00",
+        "reviewed_by": 1125550202,
+        "reviewed_at": "2026-12-09T18:20:04.670557+00:00"
+    },
+    "CA4D4B62": {
+        "id": "CA4D4B62",
+        "status": "failed_already_owned",
+        "vk_user_id": 1125550202,
+        "player_id": "1ec6b10d3ab64a5fb68953b782be0eb7",
+        "player_name": "Олли Бurnман",
+        "price": 1000,
+        "created_at": "2026-12-09T18:31:27.023812+00:00",
+        "reviewed_by": 1125550202,
+        "reviewed_at": "2026-12-09T18:31:40.224181+00:00"
+    },
+    "0FE5F2DE": {
+        "id": "0FE5F2DE",
+        "status": "approved",
+        "vk_user_id": 1125550202,
+        "player_id": "1ec6b10d3ab64a5fb68953b782be0eb7",
+        "player_name": "Олли Бurnман",
+        "price": 1001,
+        "peer_id": null,
+        "created_at": "2026-12-13T09:13:33.845651+00:00",
+        "reviewed_by": 1125550202,
+        "reviewed_at": "2026-12-13T09:21:05.789216+00:00"
+    },
+    "88E63E25": {
+        "id": "88E63E25",
+        "status": "approved",
+        "vk_user_id": 1028764957,
+        "player_id": "1157b3a9603c4a11823c2b7494b6322e",
+        "player_name": "крошка кртошка",
+        "price": 1002,
+        "peer_id": 2000000001,
+        "created_at": "2026-12-13T10:03:58.570276+00:00",
+        "reviewed_by": 1125550202,
+        "reviewed_at": "2026-12-13T10:04:28.038165+00:00"
+    }
+}

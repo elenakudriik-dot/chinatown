@@ -1,0 +1,16 @@
+{
+    "1a158f58-91f8-473a-a64f-6355da3758fc": {
+        "id": "1a158f58-91f8-473a-a64f-6355da3758fc",
+        "name": "Династия",
+        "leader": "1157b3a9603c4a11823c2b7494b6322e",
+        "members": [
+            "1157b3a9603c4a11823c2b7494b6322e"
+        ],
+        "challenge_cooldowns": {},
+        "resignation_vote": null,
+        "election_open": false,
+        "election_candidates": [],
+        "election_race_active": false,
+        "leadership_challenge_active": false
+    }
+}

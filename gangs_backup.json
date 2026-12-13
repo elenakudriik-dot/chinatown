@@ -1,0 +1,19 @@
+{
+    "f12bac5f-dec2-4d63-a332-4bd4a31d4227": {
+        "id": "f12bac5f-dec2-4d63-a332-4bd4a31d4227",
+        "name": "бурмалда",
+        "leader": null,
+        "members": [
+            "abc916f2235c4124b890bbff90fb54dc",
+            "c83aaf9ea16c4667ba26e8995ea74cac"
+        ],
+        "challenge_cooldowns": {
+            "c83aaf9ea16c4667ba26e8995ea74cac": "2026-11"
+        },
+        "resignation_vote": null,
+        "election_open": true,
+        "election_candidates": [],
+        "election_race_active": false,
+        "leadership_challenge_active": false
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "scuderia_ferrari": {
+        "id": "scuderia_ferrari",
+        "name": "Scuderia Ferrari Racing",
+        "members": [
+            "1ec6b10d3ab64a5fb68953b782be0eb7",
+            "0620df50bbf04f68b4dba3c95dc93f64"
+        ],
+        "roles": {
+            "1ec6b10d3ab64a5fb68953b782be0eb7": "Гонщик",
+            "0620df50bbf04f68b4dba3c95dc93f64": "Гонщик"
+        }
+    },
+    "red_bull": {
+        "id": "red_bull",
+        "name": "Red Bull Racing",
+        "members": [],
+        "roles": {}
+    },
+    "amg_petronas": {
+        "id": "amg_petronas",
+        "name": "AMG Petronas Racing (Mercedes)",
+        "members": [],
+        "roles": {}
+    },
+    "mclaren": {
+        "id": "mclaren",
+        "name": "McLaren Racing",
+        "members": [],
+        "roles": {}
+    },
+    "aston_martin": {
+        "id": "aston_martin",
+        "name": "Aston Martin Racing",
+        "members": [],
+        "roles": {}
+    }
+}

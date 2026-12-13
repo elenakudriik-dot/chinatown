@@ -1,0 +1,31 @@
+{
+    "name": "Оливер Берман",
+    "faction": "Ночные гонщики",
+    "level": 3,
+    "exp": 25,
+    "hp": 100,
+    "strength": 4,
+    "agility": 5,
+    "stamina": 3,
+    "cars": [
+        {
+            "name": "Toyota Supra MK4",
+            "speed": 9,
+            "handling": 6,
+            "level": 1,
+            "exp": 0,
+            "durability": 100
+        },
+        {
+            "name": "BMW M3 E46",
+            "speed": 10,
+            "handling": 8,
+            "level": 2,
+            "exp": 0,
+            "durability": 105
+        }
+    ],
+    "money": 300,
+    "active_car": 0,
+    "current_district": "Центральный район"
+}

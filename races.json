@@ -1,0 +1,380 @@
+[
+    {
+        "id": "e9f807",
+        "creator_id": "9d3c96af248a42eab192edbb754cefba",
+        "creator_name": "Макс Ферстаппен",
+        "status": "finished",
+        "round": 5,
+        "max_rounds": 5,
+        "participants": [
+            {
+                "player_id": "9d3c96af248a42eab192edbb754cefba",
+                "player_name": "Макс Ферстаппен",
+                "car": {
+                    "name": "BMW M3 E46",
+                    "price": 150,
+                    "speed": 8,
+                    "handling": 7,
+                    "durability": 92,
+                    "level": 1,
+                    "exp": 0
+                },
+                "action": "рывок",
+                "round_points": 16,
+                "total_points": 104
+            }
+        ],
+        "results": [
+            {
+                "player_id": "9d3c96af248a42eab192edbb754cefba",
+                "player_name": "Макс Ферстаппен",
+                "car": {
+                    "name": "BMW M3 E46",
+                    "price": 150,
+                    "speed": 8,
+                    "handling": 7,
+                    "durability": 92,
+                    "level": 1,
+                    "exp": 0
+                },
+                "action": "рывок",
+                "round_points": 16,
+                "total_points": 104
+            }
+        ],
+        "rewards_given": true,
+        "round_event": {
+            "name": "Крутой поворот",
+            "description": "Впереди крутой поворот. Важно сохранить контроль над машиной.",
+            "bonuses": {
+                "рывок": -3,
+                "ровный темп": 1,
+                "осторожный ход": 4
+            }
+        },
+        "race_type": "illegal",
+        "caste": "Аксель"
+    },
+    {
+        "id": "b7e154",
+        "creator_id": "1ec6b10d3ab64a5fb68953b782be0eb7",
+        "creator_name": "Олли Бurnман",
+        "status": "finished",
+        "round": 5,
+        "max_rounds": 5,
+        "participants": [
+            {
+                "player_id": "1ec6b10d3ab64a5fb68953b782be0eb7",
+                "player_name": "Олли Бurnман",
+                "car": {
+                    "name": "Toyota Supra MK4",
+                    "price": 200,
+                    "speed": 9,
+                    "handling": 6,
+                    "durability": 118,
+                    "level": 1,
+                    "exp": 0
+                },
+                "action": "ровный темп",
+                "round_points": 17,
+                "total_points": 101
+            }
+        ],
+        "results": [
+            {
+                "player_id": "1ec6b10d3ab64a5fb68953b782be0eb7",
+                "player_name": "Олли Бurnман",
+                "car": {
+                    "name": "Toyota Supra MK4",
+                    "price": 200,
+                    "speed": 9,
+                    "handling": 6,
+                    "durability": 118,
+                    "level": 1,
+                    "exp": 0
+                },
+                "action": "ровный темп",
+                "round_points": 17,
+                "total_points": 101
+            }
+        ],
+        "rewards_given": true,
+        "round_event": {
+            "name": "Крутой поворот",
+            "description": "Впереди крутой поворот. Важно сохранить контроль над машиной.",
+            "bonuses": {
+                "рывок": -3,
+                "ровный темп": 1,
+                "осторожный ход": 4
+            }
+        },
+        "race_type": "legal",
+        "caste": "Сальхов"
+    },
+    {
+        "id": "6d6bfe",
+        "creator_id": "1157b3a9603c4a11823c2b7494b6322e",
+        "creator_name": "крошка кртошка",
+        "status": "cancelled",
+        "round": 0,
+        "max_rounds": 5,
+        "participants": [
+            {
+                "player_id": "1157b3a9603c4a11823c2b7494b6322e",
+                "player_name": "крошка кртошка",
+                "car": {
+                    "name": "Chevrolet Corvette C5",
+                    "price": 400,
+                    "speed": 5,
+                    "handling": 7,
+                    "durability": 100,
+                    "car_id": "7e67b145851a4589a93ec1f0d3790f29",
+                    "equipped_items": [],
+                    "level": 1,
+                    "exp": 0,
+                    "_base_durability": 100,
+                    "_last_effective_durability": 100
+                },
+                "action": null,
+                "round_points": 0,
+                "total_points": 0
+            }
+        ],
+        "results": [],
+        "rewards_given": false,
+        "round_event": null,
+        "race_type": "illegal",
+        "caste": "Аксель",
+        "cancelled_reason": "Недостаточно участников после удаления персонажа."
+    },
+    {
+        "id": "138cbf",
+        "creator_id": "1157b3a9603c4a11823c2b7494b6322e",
+        "creator_name": "крошка кртошка",
+        "status": "cancelled",
+        "round": 5,
+        "max_rounds": 5,
+        "participants": [
+            {
+                "player_id": "1157b3a9603c4a11823c2b7494b6322e",
+                "player_name": "крошка кртошка",
+                "car": {
+                    "name": "Chevrolet Corvette C5",
+                    "price": 400,
+                    "speed": 5,
+                    "handling": 7,
+                    "durability": 83,
+                    "car_id": "7e67b145851a4589a93ec1f0d3790f29",
+                    "equipped_items": [],
+                    "level": 1,
+                    "exp": 0,
+                    "_base_durability": 83,
+                    "_last_effective_durability": 83
+                },
+                "action": "рывок",
+                "round_points": 0,
+                "total_points": 50
+            }
+        ],
+        "results": [],
+        "rewards_given": false,
+        "round_event": null,
+        "race_type": "leadership",
+        "gang_id": "1a158f58-91f8-473a-a64f-6355da3758fc",
+        "challenger_id": null,
+        "leader_id": "1157b3a9603c4a11823c2b7494b6322e",
+        "cancelled_reason": "Один из участников удалён администратором."
+    },
+    {
+        "id": "b65fd2",
+        "creator_id": "1157b3a9603c4a11823c2b7494b6322e",
+        "creator_name": "крошка кртошка",
+        "status": "finished",
+        "round": 5,
+        "max_rounds": 5,
+        "participants": [
+            {
+                "player_id": "1157b3a9603c4a11823c2b7494b6322e",
+                "player_name": "крошка кртошка",
+                "car": {
+                    "name": "Chevrolet Corvette C5",
+                    "price": 400,
+                    "speed": 5,
+                    "handling": 7,
+                    "durability": 58,
+                    "car_id": "7e67b145851a4589a93ec1f0d3790f29",
+                    "equipped_items": [],
+                    "level": 1,
+                    "exp": 0,
+                    "_base_durability": 58,
+                    "_last_effective_durability": 58
+                },
+                "action": "ровный темп",
+                "round_points": 19,
+                "total_points": 77
+            }
+        ],
+        "results": [
+            {
+                "player_id": "1157b3a9603c4a11823c2b7494b6322e",
+                "player_name": "крошка кртошка",
+                "car": {
+                    "name": "Chevrolet Corvette C5",
+                    "price": 400,
+                    "speed": 5,
+                    "handling": 7,
+                    "durability": 58,
+                    "car_id": "7e67b145851a4589a93ec1f0d3790f29",
+                    "equipped_items": [],
+                    "level": 1,
+                    "exp": 0,
+                    "_base_durability": 58,
+                    "_last_effective_durability": 58
+                },
+                "action": "ровный темп",
+                "round_points": 19,
+                "total_points": 77
+            }
+        ],
+        "rewards_given": true,
+        "round_event": {
+            "name": "Скользкая дорога",
+            "description": "Покрытие стало скользким. Лучше не торопиться.",
+            "bonuses": {
+                "рывок": -4,
+                "ровный темп": 1,
+                "осторожный ход": 4
+            }
+        },
+        "race_type": "illegal",
+        "caste": "Аксель"
+    },
+    {
+        "id": "cfd83f",
+        "creator_id": "1157b3a9603c4a11823c2b7494b6322e",
+        "creator_name": "крошка кртошка",
+        "status": "finished",
+        "round": 5,
+        "max_rounds": 5,
+        "participants": [
+            {
+                "player_id": "1157b3a9603c4a11823c2b7494b6322e",
+                "player_name": "крошка кртошка",
+                "car": {
+                    "name": "Chevrolet Corvette C5",
+                    "price": 400,
+                    "speed": 5,
+                    "handling": 7,
+                    "durability": 30,
+                    "car_id": "7e67b145851a4589a93ec1f0d3790f29",
+                    "equipped_items": [],
+                    "level": 1,
+                    "exp": 50,
+                    "_base_durability": 30,
+                    "_last_effective_durability": 30
+                },
+                "action": "рывок",
+                "round_points": 13,
+                "total_points": 61
+            }
+        ],
+        "results": [
+            {
+                "player_id": "1157b3a9603c4a11823c2b7494b6322e",
+                "player_name": "крошка кртошка",
+                "car": {
+                    "name": "Chevrolet Corvette C5",
+                    "price": 400,
+                    "speed": 5,
+                    "handling": 7,
+                    "durability": 30,
+                    "car_id": "7e67b145851a4589a93ec1f0d3790f29",
+                    "equipped_items": [],
+                    "level": 1,
+                    "exp": 50,
+                    "_base_durability": 30,
+                    "_last_effective_durability": 30
+                },
+                "action": "рывок",
+                "round_points": 13,
+                "total_points": 61
+            }
+        ],
+        "rewards_given": true,
+        "round_event": {
+            "name": "Крутой поворот",
+            "description": "Впереди крутой поворот. Важно сохранить контроль над машиной.",
+            "bonuses": {
+                "рывок": -3,
+                "ровный темп": 1,
+                "осторожный ход": 4
+            }
+        },
+        "race_type": "illegal",
+        "caste": "Аксель"
+    },
+    {
+        "id": "9bd6ee",
+        "creator_id": "1157b3a9603c4a11823c2b7494b6322e",
+        "creator_name": "крошка кртошка",
+        "status": "finished",
+        "round": 5,
+        "max_rounds": 5,
+        "participants": [
+            {
+                "player_id": "1157b3a9603c4a11823c2b7494b6322e",
+                "player_name": "крошка кртошка",
+                "car": {
+                    "name": "Chevrolet Corvette C5",
+                    "price": 400,
+                    "speed": 6,
+                    "handling": 8,
+                    "durability": 9,
+                    "car_id": "7e67b145851a4589a93ec1f0d3790f29",
+                    "equipped_items": [],
+                    "level": 2,
+                    "exp": 0,
+                    "_base_durability": 9,
+                    "_last_effective_durability": 9
+                },
+                "action": "рывок",
+                "round_points": 15,
+                "total_points": 74
+            }
+        ],
+        "results": [
+            {
+                "player_id": "1157b3a9603c4a11823c2b7494b6322e",
+                "player_name": "крошка кртошка",
+                "car": {
+                    "name": "Chevrolet Corvette C5",
+                    "price": 400,
+                    "speed": 6,
+                    "handling": 8,
+                    "durability": 9,
+                    "car_id": "7e67b145851a4589a93ec1f0d3790f29",
+                    "equipped_items": [],
+                    "level": 2,
+                    "exp": 0,
+                    "_base_durability": 9,
+                    "_last_effective_durability": 9
+                },
+                "action": "рывок",
+                "round_points": 15,
+                "total_points": 74
+            }
+        ],
+        "rewards_given": true,
+        "round_event": {
+            "name": "Боковой ветер",
+            "description": "Сильный боковой ветер мешает удерживать выбранную траекторию.",
+            "bonuses": {
+                "рывок": -3,
+                "ровный темп": 1,
+                "осторожный ход": 2
+            }
+        },
+        "race_type": "illegal",
+        "caste": "Аксель"
+    }
+]

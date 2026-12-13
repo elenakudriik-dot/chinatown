@@ -1,0 +1,216 @@
+{
+    "9d3c96af248a42eab192edbb754cefba": {
+        "id": "9d3c96af248a42eab192edbb754cefba",
+        "name": "Макс Ферстаппен",
+        "caste": "Аксель",
+        "reputation": 105,
+        "inventory": {
+            "doll_tow_hitch": {
+                "quantity": 1
+            },
+            "head_massager": {
+                "quantity": 1
+            },
+            "officials_badge": {
+                "quantity": 1
+            }
+        },
+        "last_gacha_date": "2026-12-12",
+        "level": 1,
+        "exp": 0,
+        "hp": 100,
+        "money": 49335,
+        "strength": 1,
+        "agility": 1,
+        "stamina": 1,
+        "cars": [
+            {
+                "name": "Porsche Cayman GT4 (981)",
+                "caste": "Аксель",
+                "price": 550,
+                "speed": 6,
+                "handling": 10,
+                "durability": 100,
+                "level": 1,
+                "exp": 0,
+                "car_id": "1d8a4b51be9f4e18b81487df0dc10c5f",
+                "equipped_items": []
+            },
+            {
+                "name": "Chevrolet Corvette C5",
+                "caste": "Аксель",
+                "price": 400,
+                "speed": 5,
+                "handling": 7,
+                "durability": 100,
+                "level": 1,
+                "exp": 0,
+                "car_id": "b9cff2f923e64df9a5a0f7ab74b8f5db",
+                "equipped_items": []
+            }
+        ],
+        "active_car": 1,
+        "active_race_id": null,
+        "last_night_race_friday": null,
+        "cosmetics": {}
+    },
+    "1ec6b10d3ab64a5fb68953b782be0eb7": {
+        "id": "1ec6b10d3ab64a5fb68953b782be0eb7",
+        "name": "Олли Бurnман",
+        "caste": "Сальхов",
+        "reputation": 20,
+        "inventory": {
+            "dashboard_dog": {
+                "quantity": 1
+            },
+            "rose_gear_shift": {
+                "quantity": 1
+            }
+        },
+        "last_gacha_date": "2026-12-13",
+        "level": 1,
+        "exp": 0,
+        "hp": 100,
+        "money": 995938,
+        "strength": 1,
+        "agility": 1,
+        "stamina": 1,
+        "cars": [
+            {
+                "name": "Chevrolet Corvette Z06",
+                "price": 700,
+                "speed": 13,
+                "handling": 9,
+                "durability": 101,
+                "car_id": "8d39c8ec65884f5bb5d8e0a83e8aaf07",
+                "equipped_items": [
+                    {
+                        "item_id": "bimbo_steering_cover"
+                    }
+                ],
+                "level": 1,
+                "exp": 0
+            },
+            {
+                "name": "Dodge Challenger SRT Hellcat",
+                "price": 600,
+                "speed": 8,
+                "handling": 6,
+                "durability": 100,
+                "car_id": "217b710d4b39430cab7379ec50bb725d",
+                "equipped_items": [],
+                "level": 1,
+                "exp": 0
+            }
+        ],
+        "active_car": 0,
+        "active_race_id": null,
+        "cosmetics": {
+            "custom_aerography": {
+                "name": "Кастомная аэрография",
+                "quantity": 1,
+                "price": 1000,
+                "purchased_at": "2026-12-09T18:20:04.670000+00:00",
+                "order_id": "8665CCB7"
+            },
+            "angel_eyes": {
+                "name": "Ангельские глазки",
+                "quantity": 1,
+                "purchased_at": "2026-12-09T19:05:35.266175+00:00"
+            },
+            "raptor": {
+                "name": "Покрытие «Раптор»",
+                "quantity": 1,
+                "purchased_at": "2026-12-09T19:14:18.630367+00:00"
+            }
+        },
+        "last_night_race_friday": null
+    },
+    "b601757d9c694aa08cbd86250da1112c": {
+        "id": "b601757d9c694aa08cbd86250da1112c",
+        "name": "Тран Винх",
+        "caste": "Сальхов",
+        "reputation": 0,
+        "inventory": {},
+        "last_gacha_date": null,
+        "level": 1,
+        "exp": 0,
+        "hp": 100,
+        "money": 800,
+        "strength": 1,
+        "agility": 1,
+        "stamina": 1,
+        "cars": [],
+        "active_car": null,
+        "active_race_id": null,
+        "last_night_race_friday": null,
+        "cosmetics": {}
+    },
+    "1157b3a9603c4a11823c2b7494b6322e": {
+        "id": "1157b3a9603c4a11823c2b7494b6322e",
+        "name": "крошка кртошка",
+        "caste": "Аксель",
+        "reputation": 210,
+        "inventory": {
+            "dashboard_icons": {
+                "quantity": 1
+            },
+            "dashboard_dog": {
+                "quantity": 1
+            }
+        },
+        "last_gacha_date": "2026-12-13",
+        "level": 2,
+        "exp": 0,
+        "hp": 100,
+        "money": 9097,
+        "strength": 1,
+        "agility": 1,
+        "stamina": 1,
+        "cars": [
+            {
+                "name": "Chevrolet Corvette C5",
+                "price": 400,
+                "speed": 10,
+                "handling": 9,
+                "durability": 14,
+                "car_id": "7e67b145851a4589a93ec1f0d3790f29",
+                "equipped_items": [],
+                "level": 2,
+                "exp": 50
+            }
+        ],
+        "active_car": 0,
+        "active_race_id": null,
+        "last_night_race_friday": null,
+        "cosmetics": {
+            "custom_aerography": {
+                "name": "Кастомная аэрография",
+                "quantity": 1,
+                "price": 1002,
+                "purchased_at": "2026-12-13T10:04:28.036968+00:00",
+                "order_id": "88E63E25"
+            }
+        }
+    },
+    "0620df50bbf04f68b4dba3c95dc93f64": {
+        "id": "0620df50bbf04f68b4dba3c95dc93f64",
+        "name": "габзавр\\",
+        "caste": "Сальхов",
+        "reputation": 0,
+        "inventory": {},
+        "last_gacha_date": null,
+        "level": 1,
+        "exp": 0,
+        "hp": 100,
+        "money": 10449,
+        "strength": 1,
+        "agility": 1,
+        "stamina": 1,
+        "cars": [],
+        "active_car": null,
+        "active_race_id": null,
+        "last_night_race_friday": null,
+        "cosmetics": {}
+    }
+}
