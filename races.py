@@ -981,14 +981,15 @@ def create_race_vk(player, save_callback):
     save_races(races)
     set_active_race(player, race["id"], save_callback)
 
-    race_label = "легальная гонка (Сальхов)" if race["race_type"] == "legal" else "нелегальная гонка (Аксель)"
+  race_label = "легальная гонка (Сальхов)" if race["race_type"] == "legal" else "нелегальная гонка (Аксель)"
     return (
         "ГОНОЧНАЯ СЕССИЯ СОЗДАНА\n\n"
+        f"ID гонки: {race['id']}\n"
         f"Тип: {race_label}\n"
         f"Создатель: {player['name']}\n"
         f"Автомобиль: {active_car['name']}\n\n"
         "Ожидаем участников!\n"
-        "Чтобы присоединиться, напишите «список гонок» и выберите номер этой гонки."
+        f"Чтобы присоединиться, напишите: присоединиться {race['id']}"
     )
 
 
@@ -1069,8 +1070,9 @@ def list_races_vk(player):
         can_join = _player_can_join_race(player, race)
         is_participant = find_participant(race, player["id"]) is not None
 
-        result += (
+       result += (
             f"{displayed_count}. {race.get('creator_name', 'Неизвестно')}\n"
+            f"ID гонки: {race.get('id')}\n"
             f"Тип: {type_label}\n"
             f"Участники: {len(race.get('participants', []))}/{MAX_PARTICIPANTS}\n"
         )
@@ -1080,7 +1082,7 @@ def list_races_vk(player):
         if is_participant:
             result += "Статус: Вы уже участвуете в этой гонке\n\n"
         elif can_join:
-            result += f"Присоединиться: присоединиться {displayed_count}\n\n"
+            result += f"Присоединиться: присоединиться {race.get('id')}\n\n"
         else:
             result += "Статус: Недоступна для вас (не та лига, нет 2 машин или не пятница)\n\n"
 
@@ -1098,18 +1100,22 @@ def join_race_vk(player, race_number, save_callback):
     if error:
         return error
 
-    try:
-        selected_number = int(str(race_number).strip())
-    except (TypeError, ValueError):
-        return "Укажите номер гонки из списка. Например: присоединиться 1"
-
+    raw = str(race_number).strip()
     races = load_races()
-    available_races = [r for r in races if _player_can_join_race(player, r)]
 
-    if selected_number < 1 or selected_number > len(available_races):
-        return "Гонки с таким номером нет или она больше недоступна.\nНапишите «гонки», чтобы обновить список."
+    # Сначала пробуем как ID гонки (основной путь)
+    race = find_race(races, raw)
 
-    race = available_races[selected_number - 1]
+    # Обратная совместимость: если ввели число — трактуем как номер в списке доступных
+    if race is None:
+        try:
+            selected_number = int(raw)
+        except (TypeError, ValueError):
+            return "Укажите ID гонки из списка. Например: присоединиться a1b2c3"
+        available_races = [r for r in races if _player_can_join_race(player, r)]
+        if selected_number < 1 or selected_number > len(available_races):
+            return "Гонки с таким ID/номером нет.\nНапишите «гонки», чтобы обновить список."
+        race = available_races[selected_number - 1]
 
     if not _player_can_join_race(player, race):
         return "Эта гонка больше недоступна для присоединения.\nНапишите «гонки», чтобы обновить список."
@@ -1132,10 +1138,10 @@ def join_race_vk(player, race_number, save_callback):
         player["last_night_race_friday"] = friday_key
         save_callback(player)
 
-    set_active_race(player, race["id"], save_callback)
+ set_active_race(player, race["id"], save_callback)
     return (
         "Вы присоединились к гонке!\n\n"
-        f"Гонка: {selected_number}\n"
+        f"ID гонки: {race['id']}\n"
         f"Автомобиль: {active_car['name']}\n"
         f"Участников: {len(race['participants'])}/{MAX_PARTICIPANTS}"
     )
