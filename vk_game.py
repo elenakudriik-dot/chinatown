@@ -2797,7 +2797,6 @@ def handle_message(vk_user_id, message, silent_unknown=False, peer_id=None):
             
             race["participants"].append(r.make_participant(player, active_car))
             
-            # Если это Сальхов и нелегальная гонка - записываем, что он потратил пятницу
             if caste == "Сальхов" and race_type == "illegal":
                 player["last_night_race_friday"] = friday_key
                 
@@ -2805,12 +2804,32 @@ def handle_message(vk_user_id, message, silent_unknown=False, peer_id=None):
             r.set_active_race(player, race["id"], game.save_player)
             
             return f"Вы присоединились к гонке!\n\nАвтомобиль: {active_car['name']}\nУчастников: {len(race['participants'])}/{r.MAX_PARTICIPANTS}"
+
+        # Если ввели номер из списка (цифру)
+        return races.join_race_vk(
+            player,
+            race_input,
+            game.save_player
+        )
+
+    if command.startswith("присоединиться "):
+        player = get_active_character(vk_user_id)
+        if player is None:
+            return "Сначала выберите персонажа."
+            
+        race_input = command.replace("присоединиться ", "").strip()
         
+        return races.join_race_vk(
+            player,
+            race_input,
+            game.save_player
+        )
+
     if command == "список гонок":
         player = get_active_character(vk_user_id)
         if player is None:
             return "Сначала создайте или выберите персонажа."
-        return races.list_races_vk(player)
+        return races.list_races_vk(player)        
 
     if command == "состояние гонки":
         player = get_active_character(vk_user_id)
