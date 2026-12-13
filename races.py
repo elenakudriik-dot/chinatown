@@ -981,7 +981,7 @@ def create_race_vk(player, save_callback):
     save_races(races)
     set_active_race(player, race["id"], save_callback)
 
-  race_label = "легальная гонка (Сальхов)" if race["race_type"] == "legal" else "нелегальная гонка (Аксель)"
+    race_label = "легальная гонка (Сальхов)" if race["race_type"] == "legal" else "нелегальная гонка (Аксель)"
     return (
         "ГОНОЧНАЯ СЕССИЯ СОЗДАНА\n\n"
         f"ID гонки: {race['id']}\n"
@@ -1070,7 +1070,7 @@ def list_races_vk(player):
         can_join = _player_can_join_race(player, race)
         is_participant = find_participant(race, player["id"]) is not None
 
-       result += (
+        result += (
             f"{displayed_count}. {race.get('creator_name', 'Неизвестно')}\n"
             f"ID гонки: {race.get('id')}\n"
             f"Тип: {type_label}\n"
@@ -1138,7 +1138,7 @@ def join_race_vk(player, race_number, save_callback):
         player["last_night_race_friday"] = friday_key
         save_callback(player)
 
- set_active_race(player, race["id"], save_callback)
+    set_active_race(player, race["id"], save_callback)
     return (
         "Вы присоединились к гонке!\n\n"
         f"ID гонки: {race['id']}\n"
