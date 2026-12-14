@@ -696,7 +696,7 @@ def start_race(player, save_callback):
 
     save_races(races)
 
-    print("\n========== ГОНОКА НАЧАЛАСЬ ==========")
+    print("\n========== ГОНКА НАЧАЛАСЬ ==========")
     print("Количество участников:", len(race["participants"]))
     print("Количество раундов:", race["max_rounds"])
 
@@ -1054,7 +1054,7 @@ def calculate_round(race, reward_callback, damage_callback):
             reverse=True
         )
 
-        print("\n========== ГОНОКА ЗАВЕРШЕНА ==========")
+        print("\n========== ГОНКА ЗАВЕРШЕНА ==========")
 
         show_results(race)
 
@@ -1413,7 +1413,7 @@ def start_race_vk(player, save_callback):
     save_races(races)
 
     return (
-        "========== ГОНОКА НАЧАЛАСЬ! ==========\n\n"
+        "========== ГОНКА НАЧАЛАСЬ! ==========\n\n"
         f"ID: {race['id']}\n"
         f"Участников: {len(race['participants'])}\n"
         f"Раундов: {race['max_rounds']}\n\n"
