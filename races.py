@@ -608,7 +608,7 @@ def start_race(player, save_callback):
     set_round_event(race)
     save_races(races)
 
-    print("\nГОНОКА НАЧАЛАСЬ")
+    print("\nГОНКА НАЧАЛАСЬ")
     print("Количество участников:", len(race["participants"]))
     print("Количество раундов:", race["max_rounds"])
     print("\nПервый раунд открыт!")
@@ -847,7 +847,7 @@ def calculate_round(race, reward_callback, damage_callback):
             key=lambda p: (not p.get("disqualified", False), p["total_points"]),
             reverse=True
         )
-        print("\nГОНОКА ЗАВЕРШЕНА")
+        print("\nГОНКА ЗАВЕРШЕНА")
         show_results(race)
         damage_callback(race)
 
@@ -1178,7 +1178,7 @@ def start_race_vk(player, save_callback):
     save_races(races)
 
     return (
-        "ГОНОКА НАЧАЛАСЬ!\n\n"
+        "ГОНКА НАЧАЛАСЬ!\n\n"
         f"Участников: {len(race['participants'])}\n"
         f"Раундов: {race['max_rounds']}\n\n"
         f"Ситуация на трассе:\n"
