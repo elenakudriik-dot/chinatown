@@ -642,12 +642,12 @@ def select_active_car_vk(vk_user_id, number):
     player["active_car"] = index
     game.save_player(player)
 
+    stats = game.get_effective_car_stats(cars[index])
     return ("Активная машина изменена!\n\n"
             f"Теперь используется: {cars[index]['name']}\n"
-            f"Скорость: {cars[index]['speed']}\n"
-            f"Управляемость: {cars[index]['handling']}\n"
-            f"Прочность: {cars[index]['durability']}")
-
+            f"Скорость: {stats['speed']}/13\n"
+            f"Управляемость: {stats['handling']}/13\n"
+            f"Прочность: {stats['durability']}/200")
 
 
 #          ГЛАВНОЕ МЕНЮ
