@@ -32,18 +32,26 @@ def get_car_equipment_bonuses(car):
 
 def get_effective_car_stats(car):
     bonuses = get_car_equipment_bonuses(car)
+    is_premium = bool(car.get("premium"))
+    max_stat = 30 if is_premium else 13
+    base_dura_max = 200 if is_premium else 100
+    total_dura_max = 300 if is_premium else 200
+
     try:
-        base_durability = max(0, min(MAX_CAR_DURABILITY, int(car.get("durability", 100))))
+        current_durability = max(0, min(total_dura_max, int(car.get("durability", base_dura_max))))
     except (TypeError, ValueError):
-        base_durability = 100
+        current_durability = base_dura_max
+
+    max_durability = min(total_dura_max, base_dura_max + bonuses["durability"])
+    effective_durability = min(max_durability, current_durability)
 
     return {
-        "speed": min(13, max(0, int(car.get("speed", 1))) + bonuses["speed"]),
-        "handling": min(13, max(0, int(car.get("handling", 1))) + bonuses["handling"]),
-        "durability": min(MAX_CAR_DURABILITY, base_durability + bonuses["durability"]),
+        "speed": min(max_stat, max(0, int(car.get("speed", 1))) + bonuses["speed"]),
+        "handling": min(max_stat, max(0, int(car.get("handling", 1))) + bonuses["handling"]),
+        "durability": effective_durability,
+        "max_durability": max_durability,
         "durability_bonus": bonuses["durability"],
     }
-
 
 def save_all_players():
     with open(FILE_NAME, "w", encoding="utf-8") as file:
@@ -58,8 +66,11 @@ def save_player(player):
                 car["equipped_items"] = []
             import gacha
             catalog = {item["id"]: item for item in gacha.ITEMS}
+            is_premium = bool(car.get("premium"))
+            max_stat = 30 if is_premium else 13
+            dura_limit = 300 if is_premium else 200
             try:
-                current_durability = max(0, min(MAX_CAR_DURABILITY, int(car.get("durability", 100))))
+                current_durability = max(0, min(dura_limit, int(car.get("durability", 100))))
             except (TypeError, ValueError):
                 current_durability = 100
             applied_durability_bonus = 0
@@ -68,20 +79,19 @@ def save_player(player):
                     continue
                 item = catalog.get(entry.get("item_id"))
                 if item and item.get("stat") == "durability" and "durability_bonus_applied" not in entry:
-                    applied = min(int(item.get("bonus", 0)), max(0, MAX_CAR_DURABILITY - current_durability - applied_durability_bonus))
+                    applied = min(int(item.get("bonus", 0)), max(0, dura_limit - current_durability - applied_durability_bonus))
                     entry["durability_bonus_applied"] = applied
                 if item and item.get("stat") == "durability":
                     applied_durability_bonus += max(0, int(entry.get("durability_bonus_applied", item.get("bonus", 0))))
             try:
-                car["speed"] = max(0, min(13, int(car.get("speed", 1))))
-                car["handling"] = max(0, min(13, int(car.get("handling", 1))))
-                car["durability"] = max(0, min(MAX_CAR_DURABILITY - applied_durability_bonus, int(car.get("durability", 100))))
+                car["speed"] = max(0, min(max_stat, int(car.get("speed", 1))))
+                car["handling"] = max(0, min(max_stat, int(car.get("handling", 1))))
+                car["durability"] = max(0, min(dura_limit, int(car.get("durability", 100))))
             except (TypeError, ValueError):
                 car["durability"] = 100
-
+                
     PLAYERS[player["id"]] = player
     save_all_players()
-
 
 def save_race_damage(race):
     for participant in race.get("participants", []):
@@ -268,6 +278,19 @@ CARS_BY_CASTE = {
         {"name": "Porsche Cayman GT4 (981)", "price": 550, "speed": 6, "handling": 8, "durability": 100}
     ]
 }
+
+PREMIUM_CARS = [
+    {"name": "Ferrari Daytona", "price": 5000, "speed": 20, "handling": 18, "durability": 200, "premium": True},
+    {"name": "Dodge Demon", "price": 5000, "speed": 16, "handling": 22, "durability": 200, "premium": True},
+    {"name": "Mazda RX-7", "price": 5000, "speed": 19, "handling": 19, "durability": 200, "premium": True},
+    {"name": "Mclaren W1", "price": 5000, "speed": 21, "handling": 17, "durability": 200, "premium": True},
+    {"name": "Mercedes-benz GLC", "price": 5000, "speed": 15, "handling": 23, "durability": 200, "premium": True},
+    {"name": "Mercedes AMG one", "price": 5000, "speed": 23, "handling": 15, "durability": 200, "premium": True},
+    {"name": "Pagani Huayra", "price": 5000, "speed": 18, "handling": 20, "durability": 200, "premium": True},
+]
+
+def get_premium_cars():
+    return [car.copy() for car in PREMIUM_CARS]
 
 CARS = CARS_BY_CASTE["Сальхов"] + CARS_BY_CASTE["Аксель"]
 
